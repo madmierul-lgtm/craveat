@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Craveat is a relaxed mixed-cuisine restaurant serving Western comfort food, local favourites, platters, rice dishes, noodles, and signature drinks."
+    />
+    <title>Craveat Restaurant</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Craveat home">
+        <span>CRAVE<span>AT</span></span>
+        <small>Since 2016</small>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-nav>
+        <a href="#menu">Menu</a>
+        <a href="#specials">Specials</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#visit">Visit</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-media" aria-hidden="true">
+          <img class="hero-image hero-image-main" src="assets/homemade-beef-burger.jpg" alt="" />
+          <img class="hero-image hero-image-side" src="assets/skillet-chicken.jpg" alt="" />
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow">Relaxed dining · Mixed cuisines · Comfort food</p>
+          <h1>CRAVEAT</h1>
+          <p class="tagline">Good food for every craving.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#menu">View Menu</a>
+            <a class="button button-light" href="#visit">Opening Hours</a>
+          </div>
+        </div>
+        <aside class="hours-panel" aria-label="Opening hours">
+          <span>Open daily</span>
+          <strong>1 PM - 9 PM</strong>
+        </aside>
+      </section>
+
+      <section class="intro section-pad" aria-label="Restaurant highlights">
+        <div>
+          <p class="section-kicker">About Craveat</p>
+          <h2>A relaxed restaurant serving mixed cuisines for everyday cravings.</h2>
+        </div>
+        <p>
+          Craveat brings together Western comfort food, local favourites, rice and noodle dishes,
+          sharing platters, and cafe-style drinks in an easygoing space for lunch, dinner, and casual gatherings.
+        </p>
+      </section>
+
+      <section class="featured section-pad" id="specials">
+        <div class="section-heading">
+          <p class="section-kicker">Popular Plates</p>
+          <h2>Signatures from the menu</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card large">
+            <img src="assets/homemade-beef-burger.jpg" alt="Homemade beef burger with fries" />
+            <div>
+              <span>Burgers & Sandwiches</span>
+              <h3>Homemade Beef Burger</h3>
+              <p>Beef patty, brioche bun, beef strips, cheddar, mushroom, caramelized onion, lettuce, tomato, burger sauce, and fries.</p>
+              <strong>RM 24</strong>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="assets/spaghetti-aglio-olio.jpg" alt="Spaghetti aglio olio" />
+            <div>
+              <span>Pasta</span>
+              <h3>Spaghetti Aglio Olio</h3>
+              <p>Choose chicken, beef strips, soft shell crab, or shrimp.</p>
+            </div>
+          </article>
+          <article class="feature-card">
+            <img src="assets/grilled-lamb-chop.jpg" alt="Grilled lamb chop" />
+            <div>
+              <span>Main Course</span>
+              <h3>Grilled Lamb Shoulder</h3>
+              <p>Served with sauteed vegetables, roasted potato, and black pepper or mushroom sauce.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section section-pad" id="menu">
+        <div class="section-heading">
+          <p class="section-kicker">Menu</p>
+          <h2>Mixed-cuisine favourites, cafe classics, and sharing plates</h2>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu category filters">
+          <button class="active" type="button" data-filter="all">All</button>
+          <button type="button" data-filter="pasta">Pasta</button>
+          <button type="button" data-filter="burger">Burgers</button>
+          <button type="button" data-filter="main">Mains</button>
+          <button type="button" data-filter="rice">Rice & Noodles</button>
+        </div>
+
+        <div class="menu-grid" data-menu-grid>
+          <article class="menu-item" data-category="pasta">
+            <div>
+              <h3>Spaghetti Creamy Mushroom</h3>
+              <p>Mushroom sauce, parmesan, chilli flakes. Chicken or beef strips.</p>
+            </div>
+            <span>RM 22+</span>
+          </article>
+          <article class="menu-item" data-category="pasta">
+            <div>
+              <h3>Spaghetti Carbonara</h3>
+              <p>Cream, button mushroom, parmesan cheese. Chicken or beef strips.</p>
+            </div>
+            <span>RM 20+</span>
+          </article>
+          <article class="menu-item" data-category="pasta">
+            <div>
+              <h3>Mac & Cheese</h3>
+              <p>Plain, chicken popcorn, beef strips, or cajun shrimp.</p>
+            </div>
+            <span>RM 20+</span>
+          </article>
+          <article class="menu-item" data-category="burger">
+            <div>
+              <h3>Steak Sandwich</h3>
+              <p>Australian sirloin, ciabatta, tricolor pepper, caramelized onion, mushroom, cheese, and fries.</p>
+            </div>
+            <span>RM 32</span>
+          </article>
+          <article class="menu-item" data-category="burger">
+            <div>
+              <h3>Soft Shell Crab Burger</h3>
+              <p>Brioche bun, soft shell crab, burger sauce, cheese sauce, vegetables, and fries.</p>
+            </div>
+            <span>RM 26</span>
+          </article>
+          <article class="menu-item" data-category="main">
+            <div>
+              <h3>Steak with Creamy Mushroom & Onion</h3>
+              <p>Sirloin steak, mashed potato, creamy mushroom sauce, spinach, caramelized onion, and garlic bread.</p>
+            </div>
+            <span>RM 48</span>
+          </article>
+          <article class="menu-item" data-category="main">
+            <div>
+              <h3>Chermoula Salmon</h3>
+              <p>Pan-fried salmon fillet, sauteed vegetables, mashed potato, and creamy chermoula sauce.</p>
+            </div>
+            <span>RM 38</span>
+          </article>
+          <article class="menu-item" data-category="main">
+            <div>
+              <h3>Arabic Platter</h3>
+              <p>Arabic rice, fattoush salad, garlic sauce, Arabic salsa, and tomato salad.</p>
+            </div>
+            <span>RM 66+</span>
+          </article>
+          <article class="menu-item" data-category="rice">
+            <div>
+              <h3>Kunyet Chicken with Rice</h3>
+              <p>Kunyit chicken, sambal penyet, jasmine rice, egg omelet, and soup.</p>
+            </div>
+            <span>RM 16</span>
+          </article>
+          <article class="menu-item" data-category="rice">
+            <div>
+              <h3>Craveat Arabic Rice</h3>
+              <p>Arabic rice, fattoush salad, garlic sauce, Arabic salsa, and tomato salad.</p>
+            </div>
+            <span>RM 22+</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-band" aria-label="Food gallery">
+        <img src="assets/beef-quesadilla.jpg" alt="Beef quesadilla with fries" />
+        <img src="assets/buttermilk-soft-shell-crab.jpg" alt="Buttermilk soft shell crab pasta" />
+        <img src="assets/creamy-mushroom-chicken.jpg" alt="Creamy mushroom chicken spaghetti" />
+        <img src="assets/skillet-chicken.jpg" alt="Skillet chicken" />
+      </section>
+
+      <section class="drinks section-pad" id="drinks">
+        <div class="section-heading">
+          <p class="section-kicker">Drinks</p>
+          <h2>Kopitiam favourites and signatures</h2>
+        </div>
+        <div class="drink-columns">
+          <div>
+            <h3>Signature Drinks</h3>
+            <ul>
+              <li><span>Thunder Blue</span><strong>RM 8</strong></li>
+              <li><span>Lychee Mint Fizz</span><strong>RM 8</strong></li>
+              <li><span>Jasmine Peach Tea</span><strong>RM 8</strong></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Kopitiam Series</h3>
+            <ul>
+              <li><span>Teh Tarik</span><strong>RM 6+</strong></li>
+              <li><span>Kopi Tarik</span><strong>RM 6+</strong></li>
+              <li><span>Cham</span><strong>RM 6+</strong></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tea & Others</h3>
+            <ul>
+              <li><span>Chamomile Tea</span><strong>RM 6+</strong></li>
+              <li><span>Sirap Lychee</span><strong>RM 7</strong></li>
+              <li><span>Chilled Orange Juice</span><strong>RM 6</strong></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit section-pad" id="visit">
+        <div>
+          <p class="section-kicker">Visit Craveat</p>
+          <h2>Open from lunch through dinner.</h2>
+          <p>Opening hours are 1 PM - 9 PM.</p>
+        </div>
+        <div class="visit-card">
+          <span>Daily Hours</span>
+          <strong>1 PM - 9 PM</strong>
+          <a class="button button-dark" href="#menu">Plan your meal</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>CRAVEAT</span>
+      <p>Relaxed mixed-cuisine dining · Since 2016 · Good food for every craving</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
